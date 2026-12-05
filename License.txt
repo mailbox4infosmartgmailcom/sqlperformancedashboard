@@ -1,0 +1,11 @@
+END USER LICENSE AGREEMENT
+
+All rights reserved.
+
+By installing or using this Software, you agree to these terms.
+
+1. License: Creator grants you a personal, non-transferable license to use the Software. You may not copy, modify, reverse engineer, or redistribute it.
+
+2. No Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+3. No Liability: THE CREATOR SHALL NOT BE LIABLE FOR ANY DAMAGES, DATA LOSS, OR OTHER LIABILITY ARISING FROM THE USE OF THIS SOFTWARE. YOU ASSUME ALL RISKS AND RESPONSIBILITY FOR ITS USE.
